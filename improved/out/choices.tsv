@@ -1,0 +1,13 @@
+choice	taken	place in the paper	other reading tried
+baseline of a period	median of all baseline model values dated in the calendar year	equation 14 and text, page 6; "take the median of their performance"	own publication's median; year median of publication medians; previous year; 12 months up to the date
+period	calendar year	page 6, "By default, we will fix the time periods as years"	none
+rows without a logarithm	gain or human capital not above zero leaves	equations 9 and 13; the paper does not say what it does with them	none
+rows marked by the authors	one image row without the inclusion mark leaves	not in the paper, a column of the data	none
+extra data	1 where the file has a value above zero (0.5 for 41 object models), else 0; changed at the second check, before it the file's 0.5 was kept	page 7, "binary variables"; note of Table 6, page 16: 1 or 0, pre-training of a backbone included	0.5 as in the file
+time term	models 1: none; models 2: year minus 2012	Table 6 and column Trend of Tables 1 and 2; the text on page 7 says year fixed effects	year effects; months
+task dummy in the pooled model	none	Table 6, page 16	with a dummy
+human capital unit	the published index, natural logarithm	equation 13	none
+A1 estimator	OLS	Table 7 says GLS, variance form not stated	none
+standard errors	White times (n-1)/(n-k)	Table 7, page 17	none
+growth calibration	theta 1/2, gamma 2/5, beta from the capital share	note of Figure 5, page 10; Appendix A.3	none
+population growth n	1.0 percent, backed out from the printed pairs of A1, A2, B1, B2	equation 4; the value is not printed	none

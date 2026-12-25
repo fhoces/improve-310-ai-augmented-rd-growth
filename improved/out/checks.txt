@@ -1,0 +1,29 @@
+FAILED	MAIN	growth C1 and C2, percent a year	ours 10.320 and 3.161	paper 2.1 and 2.4
+FAILED	second	times the 1948 to 2021 average	ours 8.60 and 2.63	paper 1.7 and 2
+FAILED	second	sample image	ours 97	paper 96
+FAILED	second	sample object	ours 43	paper 40
+FAILED	second	sample pooled	ours 140	paper 136
+FAILED	second	A1 beta (se 0.024)	ours 0.100	paper 0.111
+FAILED	second	A1 gamma (se 0.110)	ours 0.145	paper 0.246
+FAILED	second	A2 beta (se 0.027)	ours 0.151	paper 0.14
+PASSED	second	A2 gamma (se 0.104)	ours 0.343	paper 0.35
+FAILED	second	A2 trend (se 0.036)	ours -0.168	paper 0.051
+FAILED	second	B1 beta (se 0.079)	ours 0.151	paper 0.246
+FAILED	second	B1 gamma (se 0.114)	ours 0.126	paper 0.352
+FAILED	second	B2 beta (se 0.084)	ours 0.136	paper 0.253
+FAILED	second	B2 gamma (se 0.119)	ours 0.103	paper 0.319
+FAILED	second	B2 trend (se 0.066)	ours 0.051	paper 0.013
+PASSED	second	C1 beta (se 0.024)	ours 0.142	paper 0.145
+FAILED	second	C1 gamma (se 0.082)	ours 0.135	paper 0.278
+FAILED	second	C2 beta (se 0.027)	ours 0.188	paper 0.176
+FAILED	second	C2 gamma (se 0.080)	ours 0.265	paper 0.298
+FAILED	second	C2 trend (se 0.033)	ours -0.138	paper 0.032
+FAILED	second	A1 growth	ours 2.99	paper 1.8
+FAILED	second	A2 growth	ours 1.78	paper 1.6
+FAILED	second	B1 growth	ours 41.31	paper 3.1
+FAILED	second	B2 growth	ours nan	paper 3.9
+PASSED	formula	growth from the printed C1, C2 at n = 1 (n interval 0.989 to 1.002)	ours 2.089 and 2.412	paper 2.1 and 2.4
+PASSED	must miss	capital share of today	ours 0.50 and 1.30	paper 2.1 and 2.4
+PASSED	must miss	beta and gamma exchanged	ours 6.53 and nan	paper 2.1 and 2.4
+PASSED	must miss	compute shuffled (median of 200)	ours 0.79 and 0.80	paper 2.1 and 2.4
+PASSED	must miss	image baseline errors read as accuracies	ours nan and -0.85	paper 2.1 and 2.4

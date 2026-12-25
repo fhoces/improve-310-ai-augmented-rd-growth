@@ -1,0 +1,12 @@
+imagenet rows 107
+  own publication's median (Avg)           baseline present   42  gain>0   41  and human capital>0   41
+  year, all baseline values                baseline present  107  gain>0   98  and human capital>0   98
+  year, median of Avg                      baseline present  107  gain>0   99  and human capital>0   99
+  previous year, all values                baseline present  105  gain>0  100  and human capital>0  100
+  12 months up to the date, all values     baseline present  107  gain>0  101  and human capital>0  101
+ms_coco rows 49
+  own publication's median (Avg)           baseline present   29  gain>0   26  and human capital>0   26
+  year, all baseline values                baseline present   49  gain>0   44  and human capital>0   43
+  year, median of Avg                      baseline present   49  gain>0   44  and human capital>0   43
+  previous year, all values                baseline present   46  gain>0   42  and human capital>0   41
+  12 months up to the date, all values     baseline present   49  gain>0   44  and human capital>0   43

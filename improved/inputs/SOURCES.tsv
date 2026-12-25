@@ -1,0 +1,7 @@
+file	address	date	sha256
+RD-paper-data.zip (not kept here, 8,675,263,646 bytes)	https://futuretech.mit.edu/R%26D+paper+data.zip	2026-11-20	43ca2638ced836e8f70b92946445ae3db9ccb69abe6841430e4f0107d8c3ee8c
+imagenet_data.csv	member of https://futuretech.mit.edu/R%26D+paper+data.zip	2026-11-20	0a6fc3150b27bfb891a4c4536aeb03d9e3cf2c4f43f675d7871b52f1b8ccead4
+ms_coco_data.csv	member of https://futuretech.mit.edu/R%26D+paper+data.zip	2026-11-20	aa872607e200563c92961398f5b174356b43c1f2a7710d92194dbcb0d1683040
+imagenet_baseline_data.csv	member of https://futuretech.mit.edu/R%26D+paper+data.zip	2026-11-20	4d04421bb15ff28cf3c3cadb42b0ece1d34c3c7ce8e9e022653db012b1724d00
+ms_coco_baseline_data.csv	member of https://futuretech.mit.edu/R%26D+paper+data.zip	2026-11-20	1a54e613ec46422149a6d376e6a236b132fef72d047550c7bcc9bf09de02b802
+paper_values.tsv	printed values of the article, https://doi.org/10.1016/j.respol.2024.105037	2026-12-25	345cc0585209c346d0385242cdf50fa52166104334316f92d36e77b9e43f8c4e

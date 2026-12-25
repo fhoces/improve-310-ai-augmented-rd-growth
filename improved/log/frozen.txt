@@ -1,0 +1,49 @@
+FROZEN PLAN, study 310, "Economic impacts of AI-augmented R&D", Research Policy 53 (2024) 105037.
+Fri Dec 25 12:21:59 PST 2026
+
+MAIN NUMBER. US productivity growth with AI-augmented R&D, from the pooled computer vision estimates: 2.1 percent (model C1) and
+2.4 percent (model C2) a year (article page 10, Section 7), 1.7 to 2 times the 1.2 percent average of 1948 to 2021.
+MATCH. Two-digit numbers: our growth must round to 2.1 (C1) AND 2.4 (C2). Both must hold.
+SECONDARY (reported, do not decide the level): Table 2 (C1 beta 0.145, gamma 0.278; C2 0.176, 0.298, trend 0.032), Table 1 (A1 to B2),
+each within 4 percent, with standard errors; sample sizes 96, 40, 136; growth of A (1.6 to 1.8) and B (3.1 to 3.9).
+
+INPUTS. From the authors' data zip (https://futuretech.mit.edu/R%26D+paper+data.zip, sha256 of the zip begins 43ca2638):
+imagenet_data.csv, ms_coco_data.csv (one row a model, with the authors' compute estimate and human capital index), imagenet_baseline_data.csv,
+ms_coco_baseline_data.csv (one row a publication, up to five baseline models, with a date). neural_net_data.csv (38.7 GB) is not used: the human
+capital index is already in the two model files. Printed values of the paper in inputs/paper_values.tsv.
+
+CALCULATION
+1. Performance P: image classification 1 - top_1_error/100; object detection BOX.AP/100 (article, Section 3 and equation 9: accuracy in 0 to 1).
+2. Baseline of period t (equation 14 and the text below it): the median performance over all baseline models listed in the baseline file of the task
+   whose publication date falls in calendar year t. Every non-empty baseline cell counts once, repeated models included. The baseline cells
+   of image classification are top-1 errors (P = 1 - e/100), those of object detection are box AP although the columns say error. Rows with no date or value are out.
+   Year = column "year" of the model file. Why: the text says "contemporaneous literature", the index is t, "time periods as years" is the default, and
+   "take the median of their performance" speaks of the models used as baselines. The column Avg (median within one publication) is the rival reading.
+   The lagged_sota columns of the model files are not used: the paper defines the gain against surveyed baselines, not the state of the art.
+3. Gain g = log(P/B) + log((1-B)/(1-P)) (equation 9). Dependent variable log g. Rows with g <= 0 have no log and leave. Same for human capital <= 0.
+4. Rows: models marked for inclusion by the authors (to_be_included = 1 or Included = 1; one image row has the mark empty and leaves). No other row is dropped.
+5. Regressors (Table 6 of the article): log human_capital, log final_compute_estimate (natural logs), extra_data as published (0/1 for images; 0/0.5 for
+   objects), reimplementation, intercept. A2, B2, C2 add the trend "years from 2012" = year - 2012. One intercept for the pooled model: Table 6 lists no task dummy.
+   phi'1 is read as the single intercept: it is a scalar product, and the text gives the second models, not the first, the time term.
+6. OLS for all, standard errors: White with (n-1)/(n-k) (Table 7). The paper uses GLS by REML for A1 with a variance form it does not state: A1 here is OLS, and is marked so.
+7. Growth (equation 4): f = beta/(beta+gamma); gamma' = 2/5 is NOT held for the sum: the note of Figure 5 gives theta = 1/2, gamma = 2/5, so beta' = f/(1-f) * 2/5,
+   g* = (beta' + gamma')/(1 - beta' - theta) * n.
+8. n is not printed. It is backed out from the paper's printed pairs of the OTHER models (A1, A2: 1.8 and 1.6; B1, B2: 3.1 and 3.9), never from C1 and C2: the interval of n for which
+   all four round to the printed growth; the value used is the only value in it with at most one decimal in percent. If there is none or more than one, the middle of the interval.
+   (Expected 1 percent: the reading of November had already seen that 1 percent gives 2.09 and 2.41 from the printed C1 and C2.)
+
+SAMPLE SIZES SEEN BEFORE THIS FREEZE (log/counts_before_freeze.txt, no regression run): the reading of point 2 gives 98 of 107 image rows (before the mark of point 4) and 43 of 49
+object rows; four other readings give 41/26, 99/43, 100/41, 101/43. None gives the printed 96 and 40. So the words decide, not the count.
+
+DIAGNOSTICS, marked as such, cannot replace the main result: the four other baselines; extra_data of objects set to 1 where 0.5; a task dummy; year effects in place of the trend;
+trend in months (num_date).
+
+TESTS THAT MUST FAIL (each must miss the target pair): capital share of R&D today (the paper's current region, 0.5 to 1.3 percent); beta and gamma exchanged; compute shuffled over the
+models (median of 200 draws, fixed seed); image errors read as accuracies in the baseline.
+SEEN OF THE RESULT: only the printed tables, the arithmetic of November named above, and the sample sizes. No regression has been run.
+LEVEL: 6 if the match holds (authors' processed files), 5 if not.
+
+ADDED ON 25 December 2026 BY THE SECOND CHECK (the text above is unchanged; log/frozen.sha256 is the hash of that text alone).
+Correction to point 5, extra_data. The file's 0.5 (41 object models) contradicts the paper: page 7 says "binary variables", and the note of Table 6 says 1 when a model was trained
+with extra data, pre-training of a backbone included, and 0 otherwise. The variable is now 1 where the file has a value above zero. Decided before the checker ran a regression,
+from the words of the paper alone. Growth C1 and C2 before: 5.321 and 2.706. After: 10.320 and 3.161. Both are a miss. The version with 0.5 is kept as a diagnostic.

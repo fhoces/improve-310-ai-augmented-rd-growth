@@ -1,0 +1,10 @@
+reading	n	C1_beta	C1_gamma	C1_growth	C2_beta	C2_gamma	C2_growth
+main	140	0.1417	0.1348	10.3201	0.188	0.2651	3.1609
+baseline: own	67	0.095	0.4725	1.1452	0.1323	0.5264	1.2532
+baseline: year_avg	141	0.1749	0.0436		0.2154	0.1543	
+baseline: previous_year	140	0.1632	0.0131		0.1933	0.1115	
+baseline: rolling	143	0.1202	0.1906	2.6315	0.162	0.2957	2.2049
+extra data of objects 0.5 as in the file (main version until the second check)	140	0.1327	0.1485	5.3205	0.1792	0.2787	2.7062
+task dummy	140	0.1073	0.1309	4.231	0.1536	0.2611	2.4
+trend in months / 12	140	0.1417	0.1348	10.3201	0.1873	0.2579	3.296
+year effects instead of the trend	140	0.1417	0.1348	10.3201	0.1557	0.16	7.1382
