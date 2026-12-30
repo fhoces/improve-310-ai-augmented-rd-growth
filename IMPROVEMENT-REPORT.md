@@ -5,8 +5,8 @@
 | Study | Economic impacts of AI-augmented R&D |
 | Authors | Tamay Besiroglu, Nicholas Emery-Xu and Neil Thompson, 2024 |
 | Version used | Research Policy 53 (2024) 105037, https://doi.org/10.1016/j.respol.2024.105037; the working paper, https://arxiv.org/abs/2212.08198, for the data appendix |
-| Census score before | 4 of 7: code not published |
-| Census score after | 5 of 7: the chain runs from public files and the main number misses |
+| Census score before | 3 of 6: code not published |
+| Census score after | 4 of 6: the chain runs from public files and the main number misses |
 | Date | 25 December 2026 |
 | Done by | Claude Opus, under the census project's improvement protocol |
 | Cost | 3.38 dollars at API list prices: 1.61 for the searches, the code and its checks and 1.77 for the second check and this repository |
